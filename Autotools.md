@@ -1,42 +1,46 @@
-Autotools é um conjunto de ferramentas de programação para auxiliar na compilação de pacotes de código-fonte portáveis para sistemas Unix-like. 
+Autotools is a suite of programming tools designed to assist in making source code packages portable to many Unix-like systems.
 https://developer.gnome.org/anjuta-build-tutorial/stable/create-autotools.html.en
 
-Esse ferramenta vai ser de extrema importância pois é muito trabalhoso ficar editando o Makefile do agent2D manualmente.
+Manually editing the agent2D Makefile is a hard task; thus, Autotools will be used a lot through your work.
 
-Antes de tudo, instale o Autotools:
+Install Autotools:
 ```bash
 $ sudo apt-get install autotools-dev
 ```
 
-Agora, entre na pasta do código-fonte do ibots2D e execute o comando:
+Go to the src directory of your team and run:
 ```bash
 $ autoreconf
 ```
-O comando acima só é necessário pois o Makefile original do agent2D foi feito com uma versão mais antiga do Autotools.
+The command above is only necessary because the original Makefile was created by an older Autotools version.
 
-Na pasta src do código-fonte do ibots2D existe um aquivo chamado Makefile.am. É esse arquivo que você adicionará as suas classes. Após isso, vá um nível acima da pasta src e execute.
+In the folder src of your team there is a file called Makefile.am. This file will contain your classes names. Go back to your team main folder and run:
 
 ```bash
 $ automake
 $ ./configure
 ```
-O primeiro comando gera o arquivo Makefile.in a partir do Makefile.am. O segundo comando transforma o Makefile.in em Makefile.
-Você adicionará suas classes no arquivo Makefile.am como nesse exemplo:
+The first command creates the file Makefile.in from the Makefile.am. 
+The second command generates a Makefile from the filme Makefile.in.
+
+You just need to add your classes in the Makefile.am:
+
 ```bash
 ## Process this file with automake to produce Makefile.in
 
 PLAYERSOURCES = \
-        sua_nova_classe_aqui.cpp \
+        your_new_class_here.cpp \
 	body_advance_ball_test.cpp \
 	body_clear_ball2008.cpp \
         # ....
 PLAYERHEADERS = \
-        sua_nova_classe_aqui.h \
+        your_new_class_here.h \
 	body_advance_ball_test.h \
 	body_clear_ball2008.h \
         # ...
 ```
-Feito isso, agora é só ir até a pasta src novamente e compilar o projeto com o comando:
+Now, go to the src directory and run:
+
 ```bash
 $ make
 ```
