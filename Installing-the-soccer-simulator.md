@@ -36,7 +36,7 @@ $ tar -zxpf agent2d-x.x.x.tar.gz
 ### Installing librcsc
 
 
-**IMPORTANT:** _Information about all players are written in a log in which the dot(.) is used as decimal separator. Some languages,  as Portuguese, use comma as decimal separator causing a I/O error. 
+**IMPORTANT:** _Information about all players are written in a log in which the dot(.) is used as decimal separator. Some languages,  as Portuguese, use comma as decimal separator causing an I/O error. 
 Your system language must be English. If it is not, run the command `export LC_NUMERIC="C"` on a terminal to avoid any issues._
 
 ```bash 
