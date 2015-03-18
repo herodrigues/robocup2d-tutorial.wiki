@@ -3,10 +3,10 @@ Read the articles carefully and in case of any doubt, mistake or suggestion, ema
 **WELCOME!!!**
 
 **Choose your language**
-<p align="center">
-  <img src="https://github.com/herodrigues/robocup2d/gh-pages/images/Brazil-flag-button.jpg?raw=true" "/>
+<p align="left">
+  <img src="https://github.com/herodrigues/robocup2d/blob/gh-pages/images/Brazil-flag-button.jpg?raw=true" "/>
 </p>
 
-<p align="center">
-  <img src="https://github.com/herodrigues/robocup2d/gh-pages/images/uk-flag-button.jpeg?raw=true" "/>
+<p align="right">
+  <img src="https://github.com/herodrigues/robocup2d/blob/gh-pages/images/uk-flag-button.jpeg?raw=true" "/>
 </p>
