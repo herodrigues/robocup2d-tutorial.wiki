@@ -3,9 +3,9 @@ Provavelmente, a classe mais importante para entender o funcionamento do agent2D
 Uma explicação bem simples do diagrama de Voronoi pode ser encontrada aqui: 
 http://www.ime.usp.br/~freitas/gc/voronoi.html
 
-Para entender o funcionamento do código do diagrama de Voronoi da librcsc, veja a classe [Voronoi Diagram](https://bitbucket.org/herinson/ibots2d/wiki/VoronoiDiagram).
+Para entender o funcionamento do código do diagrama de Voronoi da librcsc, veja a classe [Voronoi Diagram](https://github.com/herinson/ibots2d/wiki/VoronoiDiagram).
 
-No método actionImpl() do [SamplePlayer](https://bitbucket.org/herinson/ibots2d/wiki/SamplePlayer) (que é chamado a cada ciclo do jogo), a instância da classe FieldAnalyzer é chamada já na segunda linha. Antes dela, a chamada responsável pela estratégia de jogo também atualizada. (Mais detalhes, veja a classe [Strategy](https://bitbucket.org/herinson/ibots2d/wiki/Strategy)).
+No método actionImpl() do [SamplePlayer](https://github.com/herinson/ibots2d/wiki/SamplePlayer) (que é chamado a cada ciclo do jogo), a instância da classe FieldAnalyzer é chamada já na segunda linha. Antes dela, a chamada responsável pela estratégia de jogo também atualizada. (Mais detalhes, veja a classe [Strategy](https://github.com/herinson/ibots2d/wiki/Strategy)).
 
 ```cpp
 void

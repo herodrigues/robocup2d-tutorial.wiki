@@ -117,4 +117,4 @@ $ sudo apt-get install libgtk-3-dev
 
 ### Finalizando
 
-Com tudo instalado, está na hora de colocar uma partida para rodar e testar se tudo ocorreu sem problemas. Para isso, clique [aqui](https://bitbucket.org/herodrigues/ibots2d/wiki/Rodando-uma-partida-com-o-agent2d) e siga o tutorial.
+Com tudo instalado, está na hora de colocar uma partida para rodar e testar se tudo ocorreu sem problemas. Para isso, clique [aqui](https://github.com/herodrigues/ibots2d/wiki/Rodando-uma-partida-com-o-agent2d) e siga o tutorial.
