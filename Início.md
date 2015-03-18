@@ -1,7 +1,3 @@
-Se você está aqui é porque veio atrás de conhecimento.   
-
-Leia os artigos com atenção e qualquer dúvida, sugestão ou correção envie um e-mail para herinson.br@mail.uft.edu.br
-
 **NOTA**:
 - Em todos os artigos, o símbolo $ representa a marca do prompt do terminal. Assim, quando esse símbolo aparecer, significa que o que vem na sequência é um comando que deve ser digitado em um terminal.  
 
