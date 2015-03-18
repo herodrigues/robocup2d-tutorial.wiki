@@ -2,7 +2,7 @@
 
 Classe que representa ângulos em graus. Como bem se sabe, as funções matemáticas presentes no ANSI C são apenas para radianos, portanto, o uso dessa classe é de extrema importância em diversos cálculos durante uma partida.
 
-<img src="https://raw.githubusercontent.com/herodrigues/robocup2d/gh-pages/images/polar_coordinate_system.png">
+<img src="https://raw.githubusercontent.com/herodrigues/robocup2d/gh-pages/images/polar_coordinate_system.png" widht="50" height="50">
 
 
 Na imagem acima, se considerarmos o ponto _P_ como sendo _P(4, 3)_ logo teremos o valor do ângulo φ igual a:
