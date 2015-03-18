@@ -50,10 +50,10 @@ Locate this line:
 config_dir="${DIR}/formations-train"
 ```
 
-Com isso, você estará indicando onde estão os seus arquivos de formações. Se não souber editar formações, veja o tutorial [criando formações com o fedit](https://github.com/herodrigues/robocup2d/wiki/Criando-forma%C3%A7%C3%B5es-com-o-fedit).
-Obviamente, você pode utilizar a pasta formations-dt. Mas, como o objetivo é utilizar suas próprias formações de treino, é ideal que você as faça.
+By doing this, you will be using your own formations. If you do not know how to create and edit formations, read the tutorial [Creating formations with fedit](https://github.com/herodrigues/robocup2d/wiki/Creating-formations-with-fedit).
+Obviously, you can use the formations in the folder formations-dt. However, as the goal here is to use your own strategy, it is recommend that you create your formations.
 
-Localize esta linha:
+Locate this line:
 ```bash
 trainer="${DIR}/helios_trainer"
 ```
@@ -61,7 +61,7 @@ Put the desired trainer executable name of your team.
 
 - Players
 
-The following code loads the player and the trainer. The original code loads a single player.A
+The following code loads the player and the trainer. The original code loads a single player:
 ```bash
 OPT="-h ${host} -t ${teamname}"
 OPT="${OPT} --player-config ${config} --config_dir ${config_dir}"
@@ -96,7 +96,7 @@ opt="${opt} ${debugopt}"
 
 ping -c 1 $host
 
-# Carrega o goleiro
+# Loads the goalkeeper
 if [ $number -gt 0 ]; then
   offline_number=""
   if  [ X"${offline_mode}" != X'' ]; then
@@ -160,7 +160,7 @@ fi
 
 $trainer -h $host -t $teamname &
 ```
-If you do not want to load the goalkeeper, comment the lines above related to it and change the varible i before the players loading for i=1.
+If you do not want to load the goalkeeper, comment the lines above related to it and change the variable i before the players loading for i=1.
 You can load many players as you want just changing the value of the variable number.
 
 ### Executing the trainer
@@ -188,7 +188,7 @@ Now, run the train.sh file that you had modified.
 ```bash
 $ ./train.sh
 ```
-**You do not need to run the sample_trainer as this is already done in the train.sh script**
+**You do not need to run the sample_trainer as this is already done in the script train.sh**
 
 You may also specify some custom options:
 ```bash
@@ -197,11 +197,11 @@ Usage: ./train.sh [options]
   -h, --host HOST           specifies server host
   -t, --teamname TEAMNAME   specifies team name
 ```
-The default host is localhost and the team name is é HELIOS_base. It is possible to change this by using:
+The default host is localhost and the team name is HELIOS_base. It is possible to change this by using:
 ```bash
 $ ./train.sh -t Barcelona
 ```
-To add antoher team on the field, run the script start.sh in the opponent team scr directory.
+To add anoher team on the field, run the script start.sh in the opponent team scr directory.
 ```bash
 $ ./start.sh -t opponent_team_name
 ```
