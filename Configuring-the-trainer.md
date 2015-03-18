@@ -39,13 +39,13 @@ If you wish to use these methods, just uncomment the lines. The first method is 
 Even if you want to call sampleAction(), open its implementation and change the variable value s_state from 0 to 1 (if you do not do this then the trainer will not do anything except for starting a player which is in its kickable area).
 The method implementation consists of a finite-state machine which uses a switch and the variable s_state to store the currente state.
 
-### Configurando o trainer
+### Configuring the trainer
 
-Vá até a pasta src da sua equipe e abra o arquivo train.sh.
+Go to the team scr directory and open the file train.sh.
 
-- Formação
+- Formation
 
-Localize esta linha:
+Locate this line:
 ```bash
 config_dir="${DIR}/formations-train"
 ```
@@ -57,11 +57,11 @@ Localize esta linha:
 ```bash
 trainer="${DIR}/helios_trainer"
 ```
-E substitua pelo nome do executável do trainer da sua equipe.
+Put the desired trainer executable name of your team.
 
-- Jogadores
+- Players
 
-As linhas a seguir efetuam o carregamento dos jogadores e do técnico. Você irá encontrar boa parte comentada. O código original carrega apenas um jogador.
+The following code loads the player and the trainer. The original code loads a single player.A
 ```bash
 OPT="-h ${host} -t ${teamname}"
 OPT="${OPT} --player-config ${config} --config_dir ${config_dir}"
@@ -83,7 +83,7 @@ OPT="${OPT} ${debugopt}"
 
 $trainer -h $host -t $teamname &
 ```
-Troque as linhas acima por estas:
+Replace the lines above with the following lines:
 
 ```bash
 opt="--player-config ${config} --config_dir ${config_dir}"
@@ -114,7 +114,7 @@ if [ $number -gt 0 ]; then
   fi
 fi
 
-# Carrega os outros number - 1 jogadores 
+# Loads the number - 1 players 
 i=2
 while [ $i -le ${number} ] ; do
   offline_number=""
@@ -135,7 +135,7 @@ while [ $i -le ${number} ] ; do
   i=`expr $i + 1`
 done
 
-# Carrega o Coach 
+# Loads the coach
 if [ "${usecoach}" = "true" ]; then
   coachopt="--coach-config ${coach_conf}"
   coachopt="${coachopt} -h ${host} -p ${coach_port} -t ${teamname}"
@@ -160,50 +160,50 @@ fi
 
 $trainer -h $host -t $teamname &
 ```
-Se não quiser carregar o goleiro, apague a parte correspondente a ele e altere a variável i antes do carregamento dos jogadores para i=1.
-Obviamente, você pode carregar quantos jogadores quiser, basta alterar a variável number para o número que desejar.
+If you do not want to load the goalkeeper, comment the lines above related to it and change the varible i before the players loading for i=1.
+You can load many players as you want just changing the value of the variable number.
 
-### Executando o trainer
+### Executing the trainer
 
-Antes de executar o trainer, você deve rodar o servidor em modo coach e também você pode optar por desativar o impedimento. Execute:
+Before executing the trainer, you must run the server in coach mode (you can also disable the offside rule):
+
 ```bash
 $ rcssserver server::coach_w_referee=on server::use_offside=false
 ```
-Assim, seus jogadores não ficarão impedidos mesmo que só haja sua equipe em campo. 
 
-Para saber mais opções do servidor, execute:
+To know more about server options:
 ```bash
 $ rcssserver server::help
 ```
 
-Execute o monitor:
+Run the monitor:
 ```bash
 $ rcssmonitor &
 ```
-ou
+or
 ```bash
 $ soccerwindow2 & 
 ```
-Agora, basta executar o arquivo train.sh que você acabou de modificar.
+Now, run the train.sh file that you had modified.
 ```bash
 $ ./train.sh
 ```
-**Você não precisa executar o sample_trainer, pois no script train.sh isso já é feito.**
+**You do not need to run the sample_trainer as this is already done in the train.sh script**
 
-Você pode especificar alguns paramêtros também:
+You may also specify some custom options:
 ```bash
 $ ./train.sh --help
 Usage: ./train.sh [options]
   -h, --host HOST           specifies server host
   -t, --teamname TEAMNAME   specifies team name
 ```
-Para o host o padrão é localhost e, para o teamname, o padrão é HELIOS_base. Você pode mudar o nome do time assim:
+The default host is localhost and the team name is é HELIOS_base. It is possible to change this by using:
 ```bash
 $ ./train.sh -t Barcelona
 ```
-Se quiser adicionar outra equipe para jogar contra a sua, basta entrar no diretório dela e executar o script start.sh.
+To add antoher team on the field, run the script start.sh in the opponent team scr directory.
 ```bash
-$ ./start.sh -t NomeDaEquipeAdversaria
+$ ./start.sh -t opponent_team_name
 ```
 
-Agora você já pode treinar sua equipe sem ter que rodar uma "partida normal". Até a próxima :D
+Now you can train in your team against another team to test specific situations!
