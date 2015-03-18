@@ -8,6 +8,6 @@ _WrightEagle_: 4.0<br>
 **Número de partidas efetuadas:** 5
 
 Eis os resultados:<br><br>
-![](https://raw.github.com/herinson/ibots2d/gh-pages/images/helios_vs_wrighteagle_base.png)
+![](https://raw.github.com/herinson/robocup2d/gh-pages/images/helios_vs_wrighteagle_base.png)
 
 Uma análise do código do time base da WrightEagle ainda não foi realizada. Porém, tudo indica que o código é mais simples visualmente.

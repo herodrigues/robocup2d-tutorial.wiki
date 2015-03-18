@@ -21,7 +21,7 @@ Crie um arquivo .sh com o conteúdo abaixo:
 rcssserver server::log_times=on & 
 
 # iBots2D
-cd $TEAMS_DIR/ibots2d/src
+cd $TEAMS_DIR/robocup2d/src
 make        
 ./start.sh --debug --debug-server-connect --log-dir .
 

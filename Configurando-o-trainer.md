@@ -50,7 +50,7 @@ Localize esta linha:
 config_dir="${DIR}/formations-train"
 ```
 
-Com isso, você estará indicando onde estão os seus arquivos de formações. Se não souber editar formações, veja o tutorial [criando formações com o fedit](https://github.com/herodrigues/ibots2d/wiki/Criando-forma%C3%A7%C3%B5es-com-o-fedit).
+Com isso, você estará indicando onde estão os seus arquivos de formações. Se não souber editar formações, veja o tutorial [criando formações com o fedit](https://github.com/herodrigues/robocup2d/wiki/Criando-forma%C3%A7%C3%B5es-com-o-fedit).
 Obviamente, você pode utilizar a pasta formations-dt. Mas, como o objetivo é utilizar suas próprias formações de treino, é ideal que você as faça.
 
 Localize esta linha:
