@@ -1,4 +1,4 @@
-Read the articles carefully and in case of any doubt, mistake or suggestion, email me to herinson.br@mail.uft.edu.br
+Read the articles carefully and in case of any doubt, mistake or suggestion, create a issue in this project: https://github.com/herodrigues/robocup2d/issues
 
 **WELCOME!!!**
 
