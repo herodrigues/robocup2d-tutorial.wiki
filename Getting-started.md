@@ -11,9 +11,9 @@
 
 [2 - Running a match with agent2d](https://github.com/herodrigues/robocup2d/wiki/Rodando-uma-partida-com-o-agent2d)  
 
-[3 - Configuring the trainer](https://github.com/herodrigues/robocup2d/wiki/Configurando-o-trainer)  
+[3 - Configuring the trainer](https://github.com/herodrigues/robocup2d/wiki/Configuring-the-trainer)  
 
-[4 - Creating formations with fedit](https://github.com/herodrigues/robocup2d/wiki/Criando-formações-com-o-fedit)  
+[4 - Creating formations with fedit](https://github.com/herodrigues/robocup2d/wiki/Creating-formations-with-fedit)  
 
 - **Analyses, statistics and debugging**:  
 
@@ -21,17 +21,17 @@
 
 [1 - Autotools](https://github.com/herodrigues/robocup2d/wiki/Autotools)  
 
-[2 - git SCM: configuring, branches, commits and Github](https://github.com/herodrigues/robocup2d/wiki/git-SCM:-configura%C3%A7%C3%A3o,-branches-e-github) 
+[2 - git SCM: configuring, branches, commits and Github](https://github.com/herodrigues/robocup2d/wiki/git-SCM:-configuring,-branches-and-Github) 
  
-[3 - Useful script to run server, monitor and teams simultaneously](https://github.com/herodrigues/robocup2d/wiki/Script-para-rodar-server,-times-e-monitor)  
+[3 - Useful script to run server, monitor and teams simultaneously](https://github.com/herodrigues/robocup2d/wiki/Useful-script-to-run-server,-monitor-and-teams-simultaneously)  
 
-[4 - Script to run many teams](https://github.com/herodrigues/robocup2d/wiki/Script-com-varias-equipes)  
+[4 - Script to run many teams](https://github.com/herodrigues/robocup2d/wiki/Script-to-run-many-teams)  
 
-[5 - SoccerWindow2 as a debugger](https://github.com/herodrigues/robocup2d/wiki/SoccerWindow2 como debugger)  
+[5 - SoccerWindow2 as a debugger](https://github.com/herodrigues/robocup2d/wiki/SoccerWindow2-as-a-debugger)  
 
 - ** Team development **
 
-[1. Dynamic positioning](https://github.com/herodrigues/robocup2d/wiki/Posicionamento dinâmico)
+[1. Dynamic positioning](https://github.com/herodrigues/robocup2d/wiki/Dynamic-positioning)
 
 - **Classes**:  
 
