@@ -1,23 +1,19 @@
-Se você está aqui é porque veio atrás de conhecimento.   
+**NOTE**:
+- In all articles, the character $ represents a terminal. Thus, whenever this symbol is shown, it means that what comes next should be typed in a terminal. 
 
-Leia os artigos com atenção e qualquer dúvida, sugestão ou correção envie um e-mail para herinson.br@mail.uft.edu.br
-
-**NOTA**:
-- Em todos os artigos, o símbolo $ representa a marca do prompt do terminal. Assim, quando esse símbolo aparecer, significa que o que vem na sequência é um comando que deve ser digitado em um terminal.  
-
-- Dê preferência para usar sua distribuição Linux em inglês. Alguns problemas podem ocorrer durante a execução do simulador se sua distribuição Linux estiver em português.  
+- It is preferable to use your Linux distribution in English. Some problems were reported when executing the simulator when the system language uses comma as decimal separator, for example, Portuguese language.
 
 ### Articles:  
 
 - **Tutorials:**  
 
-[1 - Instalando o simulador](https://github.com/herodrigues/robocup2d/wiki/Instalando-o-simulador)  
+[1 - Installing the simulator](https://github.com/herodrigues/robocup2d/wiki/Instalando-o-simulador)  
 
-[2 - Rodando uma partida com o agent2D](https://github.com/herodrigues/robocup2d/wiki/Rodando-uma-partida-com-o-agent2d)  
+[2 - Running a match with agent2d](https://github.com/herodrigues/robocup2d/wiki/Rodando-uma-partida-com-o-agent2d)  
 
-[3 - Configurando o trainer](https://github.com/herodrigues/robocup2d/wiki/Configurando-o-trainer)  
+[3 - Configuring the trainer](https://github.com/herodrigues/robocup2d/wiki/Configurando-o-trainer)  
 
-[4 - Criando formações com o fedit](https://github.com/herodrigues/robocup2d/wiki/Criando-formações-com-o-fedit)  
+[4 - Creating formations with fedit](https://github.com/herodrigues/robocup2d/wiki/Criando-formações-com-o-fedit)  
 
 - **Analyses, statistics and debugging**:  
 
@@ -25,17 +21,17 @@ Leia os artigos com atenção e qualquer dúvida, sugestão ou correção envie 
 
 [1 - Autotools](https://github.com/herodrigues/robocup2d/wiki/Autotools)  
 
-[2 - git SCM: configuração, branches, commits e github](https://github.com/herodrigues/robocup2d/wiki/git-SCM:-configura%C3%A7%C3%A3o,-branches-e-github) 
+[2 - git SCM: configuring, branches, commits and Github](https://github.com/herodrigues/robocup2d/wiki/git-SCM:-configura%C3%A7%C3%A3o,-branches-e-github) 
  
-[3 - Script para rodar server, monitor e teams](https://github.com/herodrigues/robocup2d/wiki/Script-para-rodar-server,-times-e-monitor)  
+[3 - Useful script to run server, monitor and teams simultaneously](https://github.com/herodrigues/robocup2d/wiki/Script-para-rodar-server,-times-e-monitor)  
 
-[4 - Script com várias equipes](https://github.com/herodrigues/robocup2d/wiki/Script-com-varias-equipes)  
+[4 - Script to run many teams](https://github.com/herodrigues/robocup2d/wiki/Script-com-varias-equipes)  
 
-[5 - SoccerWindow2 como debugger](https://github.com/herodrigues/robocup2d/wiki/SoccerWindow2 como debugger)  
+[5 - SoccerWindow2 as a debugger](https://github.com/herodrigues/robocup2d/wiki/SoccerWindow2 como debugger)  
 
 - ** Team development **
 
-[1. Posicionamento dinâmico](https://github.com/herodrigues/robocup2d/wiki/Posicionamento dinâmico)
+[1. Dynamic positioning](https://github.com/herodrigues/robocup2d/wiki/Posicionamento dinâmico)
 
 - **Classes**:  
 
