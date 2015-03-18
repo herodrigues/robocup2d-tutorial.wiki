@@ -13,7 +13,7 @@ Now we need a monitor to visualize the match. If you have installed rcssmonitor 
 ```bash
 $ rcssmonitor &
 ```
-ou
+or
 ```bash
 $ soccerwindow2 &
 ```
