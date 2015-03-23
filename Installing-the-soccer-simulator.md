@@ -1,4 +1,4 @@
-The following steps were tested and executed using Ubuntu 12.04 LTS and Debian Wheezy 7.0
+The following steps were tested and executed using Ubuntu Linux.
 
 ### Configuring the environment and installing the server and monitor
 
