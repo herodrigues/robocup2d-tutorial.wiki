@@ -2,10 +2,31 @@ The following steps were tested and executed using Ubuntu Linux.
 
 ### Configuring the environment and installing the server and monitor
 
+**ONLY FOR UBUNTU:**
+
 Open a terminal and run the following commands:
 
 ```bash
 $ sudo apt-add-repository ppa:gnurubuntu/rubuntu
+```
+This will automatically add an entry to  your source list based on your Ubuntu version.
+
+**ANOTHER LINUX VERSION**
+
+If you're using another Linux distribution, it is recommended to add the repository of the last Ubuntu version, which is now saucy:
+
+Create the file:
+```bash
+sudo gedit /etc/apt/sources.list.d/robocup.list
+```
+
+Add the lines:
+```bash
+deb http://ppa.launchpad.net/gnurubuntu/rubuntu/ubuntu saucy main 
+deb-src http://ppa.launchpad.net/gnurubuntu/rubuntu/ubuntu saucy main 
+```
+
+```bash
 $ sudo apt-get update
 $ sudo apt-get install g++
 $ sudo apt-get install build-essential
