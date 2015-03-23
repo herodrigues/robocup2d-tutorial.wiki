@@ -2,7 +2,7 @@ The following steps were tested and executed using Ubuntu Linux.
 
 ### Configuring the environment and installing the server and monitor
 
-**ONLY FOR UBUNTU:**
+**ONLY FOR UBUNTU**
 
 Open a terminal and run the following commands:
 
@@ -25,6 +25,8 @@ Add the lines:
 deb http://ppa.launchpad.net/gnurubuntu/rubuntu/ubuntu saucy main 
 deb-src http://ppa.launchpad.net/gnurubuntu/rubuntu/ubuntu saucy main 
 ```
+
+You can now continue with the following steps:
 
 ```bash
 $ sudo apt-get update
