@@ -1,11 +1,37 @@
-  Os passos a seguir foram feitos e testados utilizando a versão 12.04 LTS da distribuição Ubuntu Linux
+  Os passos a seguir foram feitos e testados utilizando Ubuntu Linux
 
 ### Configurando o ambiente e instalando o servidor e monitor
+
+**APENAS PARA O UBUNTU**
 
 Abra o terminal (CTRL+ALT+T) e execute os seguintes comandos:
 
 ```bash
 $ sudo apt-add-repository ppa:gnurubuntu/rubuntu
+```
+
+Isso irá adicionar uma entrada no sua source list baseada na sua versão do Ubuntu.
+
+**OUTRAS DISTRIBUIÇÕES DO LINUX**
+
+Se você está usando outra distribuição Linux, é recomendado adicionar o repositório da última versão do Ubuntu, que atualmente é saucy:
+
+Crie o arquivo:
+```bash
+sudo gedit /etc/apt/sources.list.d/robocup.list
+```
+
+Adicione:
+```
+deb http://ppa.launchpad.net/gnurubuntu/rubuntu/ubuntu saucy main 
+deb-src http://ppa.launchpad.net/gnurubuntu/rubuntu/ubuntu saucy main 
+```
+
+Salve e feche o arquivo.
+
+Agora você pode continuar a instalação do simulador:
+
+```bash
 $ sudo apt-get update
 $ sudo apt-get install g++
 $ sudo apt-get install build-essential
