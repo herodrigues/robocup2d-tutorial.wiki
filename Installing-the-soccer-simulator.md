@@ -25,6 +25,7 @@ Add the lines:
 deb http://ppa.launchpad.net/gnurubuntu/rubuntu/ubuntu saucy main 
 deb-src http://ppa.launchpad.net/gnurubuntu/rubuntu/ubuntu saucy main 
 ```
+Save and close the file.
 
 You can now continue with the following steps:
 
