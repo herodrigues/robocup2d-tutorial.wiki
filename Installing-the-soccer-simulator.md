@@ -1,8 +1,15 @@
-The following steps were tested and executed using Ubuntu Linux.
-
 ### Configuring the environment and installing the server and monitor
 
-**ONLY FOR UBUNTU**
+The following steps were tested and executed using Ubuntu Linux 12.04 and Debian Wheezy 7.
+
+Open a terminal and run:
+
+```bash
+$ sudo apt-get update
+$ sudo apt-get install g++ build-essential libboost-all-dev qt4-dev-tools
+``
+
+**UBUNTU**
 
 Open a terminal and run the following commands:
 
@@ -11,33 +18,33 @@ $ sudo apt-add-repository ppa:gnurubuntu/rubuntu
 ```
 This will automatically add an entry to  your source list based on your Ubuntu version.
 
-**ANOTHER LINUX VERSION**
+Run:
+$ sudo apt-get install rcssserver rcssmonitor
 
-If you're using another Linux distribution, it is recommended to add the repository of the last Ubuntu version, which is now saucy:
+**DEBIAN**
 
-Create the file:
+Go to the Robocup's official repository on SourgeForge by clicking [here](http://en.sourceforge.jp/projects/rctools/releases/).
+
+Install bison and flex:
 ```bash
-sudo gedit /etc/apt/sources.list.d/robocup.list
+$ sudo apt-get install bison flex
 ```
 
-Add the lines:
-```bash
-deb http://ppa.launchpad.net/gnurubuntu/rubuntu/ubuntu saucy main 
-deb-src http://ppa.launchpad.net/gnurubuntu/rubuntu/ubuntu saucy main 
-```
-Save and close the file.
-
-You can now continue with the following steps:
+Extract rcssserver file:
+ _Note that x.x.x is the downloaded file version._
 
 ```bash
-$ sudo apt-get update
-$ sudo apt-get install g++
-$ sudo apt-get install build-essential
-$ sudo apt-get install libboost-all-dev
-$ sudo apt-get install qt4-dev-tools
-$ sudo apt-get install rcssserver
-$ sudo apt-get install rcssmonitor
+$ tar -zxpf rcssserver-x.x.x.tar.gz
 ```
+
+Configure and compile both rcssserver and rcssmonitor:
+```bash
+$ cd rcssserver-x.x.x
+$ ./configure && make
+$ sudo make install
+```
+
+Now you can continue with the installation, either if you're using Ubuntu or Debian:
 
 Go to the Robocup's official repository on SourgeForge by clicking [here](http://en.sourceforge.jp/projects/rctools/releases/).
 
