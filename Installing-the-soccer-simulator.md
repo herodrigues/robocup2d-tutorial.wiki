@@ -23,12 +23,12 @@ $ sudo apt-get install rcssserver rcssmonitor
 
 **DEBIAN**
 
-Go to the Robocup's official repository on SourgeForge by clicking [here](http://en.sourceforge.jp/projects/rctools/releases/).
-
 Install bison and flex:
 ```bash
 $ sudo apt-get install bison flex
 ```
+
+Go to the Robocup's official repository on SourgeForge by clicking [here](http://en.sourceforge.jp/projects/rctools/releases/) and download the files rcssserver-x.x.x.tar.gz and rcssmonitor-x.x.x.tar.gz.
 
 Extract rcssserver file:
  _Note that x.x.x is the downloaded file version._
@@ -37,12 +37,15 @@ Extract rcssserver file:
 $ tar -zxpf rcssserver-x.x.x.tar.gz
 ```
 
-Configure and compile both rcssserver and rcssmonitor:
+Configure and compile rcssserver:
 ```bash
 $ cd rcssserver-x.x.x
 $ ./configure && make
 $ sudo make install
 ```
+
+Do the same steps above with the rcssmonitor.
+____________________________________________________________________________________
 
 Now you can continue with the installation, either if you're using Ubuntu or Debian:
 
