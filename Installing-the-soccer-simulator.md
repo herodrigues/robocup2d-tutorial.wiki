@@ -7,7 +7,7 @@ Open a terminal and run:
 ```bash
 $ sudo apt-get update
 $ sudo apt-get install g++ build-essential libboost-all-dev qt4-dev-tools
-``
+```
 
 **UBUNTU**
 
