@@ -5,7 +5,6 @@ The following steps were tested and executed using Ubuntu Linux 12.04 and Debian
 Open a terminal and run:
 
 ```bash
-$ sudo apt-get update
 $ sudo apt-get install g++ build-essential libboost-all-dev qt4-dev-tools
 ```
 
@@ -15,6 +14,7 @@ Open a terminal and run the following commands:
 
 ```bash
 $ sudo apt-add-repository ppa:gnurubuntu/rubuntu
+$ sudo apt-get update
 ```
 This will automatically add an entry to  your source list based on your Ubuntu version.
 
