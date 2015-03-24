@@ -127,7 +127,7 @@ $ make
 $ sudo make install
 ```
 
-It might be shown the follow errors:
+It might be shown the following errors:
 
 ```bash
 /usr/bin/ld: cannot find -laudio
@@ -141,8 +141,7 @@ It might be shown the follow errors:
 To fix that, run:
 
 ```bash
-$ sudo apt-get install libaudio-dev
-$ sudo apt-get install libgtk-3-dev
+$ sudo apt-get install libaudio-dev libgtk-3-dev
 ```
 
 ### Conclusion
