@@ -18,8 +18,10 @@ $ sudo apt-add-repository ppa:gnurubuntu/rubuntu
 ```
 This will automatically add an entry to  your source list based on your Ubuntu version.
 
-Run:
+Install the server and monitor:
+```bash
 $ sudo apt-get install rcssserver rcssmonitor
+```
 
 **DEBIAN**
 
