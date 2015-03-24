@@ -29,10 +29,9 @@ $ sudo apt-get install bison flex
 ```
 
 Go to the Robocup's official repository on SourgeForge by clicking [here](http://en.sourceforge.jp/projects/rctools/releases/) and download the files rcssserver-x.x.x.tar.gz and rcssmonitor-x.x.x.tar.gz.
+_Note that x.x.x is the downloaded file version._
 
 Extract rcssserver file:
- _Note that x.x.x is the downloaded file version._
-
 ```bash
 $ tar -zxpf rcssserver-x.x.x.tar.gz
 ```
