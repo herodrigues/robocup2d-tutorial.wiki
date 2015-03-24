@@ -30,7 +30,7 @@ Install bison and flex:
 $ sudo apt-get install bison flex
 ```
 
-Go to the Robocup's official repository on SourgeForge by clicking [here](http://en.sourceforge.jp/projects/rctools/releases/) and download the files rcssserver-x.x.x.tar.gz and rcssmonitor-x.x.x.tar.gz.
+Go to the Robocup Soccer Simulation official repository on SourgeForge by clicking [here](http://sourceforge.net/projects/sserver/files/) and download the files rcssserver-x.x.x.tar.gz and rcssmonitor-x.x.x.tar.gz.
 _Note that x.x.x is the downloaded file version._
 
 Extract rcssserver file:
@@ -53,7 +53,7 @@ ________________________________________________________________________________
 
 Now you can continue with the installation, either if you're using Ubuntu or Debian:
 
-Go to the Robocup's official repository on SourgeForge by clicking [here](http://en.sourceforge.jp/projects/rctools/releases/).
+Go to the Robocup tools repository on SourgeForge by clicking [here](http://en.sourceforge.jp/projects/rctools/releases/).
 
 Download these files:
 - librcsc
