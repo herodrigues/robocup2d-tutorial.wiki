@@ -131,9 +131,11 @@ It might be shown the following errors:
 
 ```bash
 /usr/bin/ld: cannot find -laudio
+/usr/bin/ld: cannot find -lXt
 /usr/bin/ld: cannot find -lpng
 /usr/bin/ld: cannot find -lgobject-2.0
-/usr/bin/ld: cannot find -lXi
+/usr/bin/ld: cannot find -lSM
+/usr/bin/ld: cannot find -lICE
 /usr/bin/ld: cannot find -lXrender
 /usr/bin/ld: cannot find -lfreetype
 /usr/bin/ld: cannot find -lfontconfig
