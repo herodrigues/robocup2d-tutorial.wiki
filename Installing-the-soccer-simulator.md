@@ -143,7 +143,7 @@ It might be shown the following errors:
 To fix that, run:
 
 ```bash
-$ sudo apt-get install libaudio-dev libgtk-3-dev
+$ sudo apt-get install libaudio-dev libgtk-3-dev libxt-dev
 ```
 
 ### Conclusion
