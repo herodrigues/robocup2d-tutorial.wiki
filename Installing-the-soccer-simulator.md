@@ -45,6 +45,9 @@ $ sudo make install
 ```
 
 Do the same steps above with the rcssmonitor.
+
+**IMPORTANT: The steps above for the rcssserver and rcssmonitor where not tested in other linux distributions, but you can give a try.
+
 ____________________________________________________________________________________
 
 Now you can continue with the installation, either if you're using Ubuntu or Debian:
