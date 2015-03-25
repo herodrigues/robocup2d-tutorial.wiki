@@ -1,4 +1,4 @@
-Esta classe faz a leitura das formações do time e também define a [_role_](https://github.com/herinson/robocup2d/wiki/Roles) de cada jogador de acordo com a formação adotada.
+Esta classe faz a leitura das formações do time e também define a [_role_](https://github.com/robocup2d/robocup2d/wiki/Roles) de cada jogador de acordo com a formação adotada.
 
 Primeiramente, é necessário entender a identificação da área onde a bola está no campo. Na classe Strategy, há um _enum_ para identificar tais áreas:
 

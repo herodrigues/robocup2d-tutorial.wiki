@@ -1,4 +1,4 @@
-  Para realizar as instruções descritas neste tutorial, siga o tutorial anterior sobre a [Instalação do simulador](https://github.com/herodrigues/iBots/wiki/Instalando-o-simulador).
+  Para realizar as instruções descritas neste tutorial, siga o tutorial anterior sobre a [Instalação do simulador](https://github.com/robocup2d/iBots/wiki/Instalando-o-simulador).
 
 ### Rodando o servidor e o monitor
 

@@ -5,7 +5,7 @@ The following steps were tested and executed using Ubuntu Linux 12.04 and Debian
 Open a terminal and run:
 
 ```bash
-$ sudo apt-get install g++ build-essential libboost-all-dev qt4-dev-tools
+$ sudo apt-get install g++ build-essential libboost-all-dev qt4-dev-tools libaudio-dev libgtk-3-dev libxt-dev
 ```
 
 **UBUNTU**
@@ -127,26 +127,8 @@ $ make
 $ sudo make install
 ```
 
-It might be shown the following errors:
-
-```bash
-/usr/bin/ld: cannot find -laudio
-/usr/bin/ld: cannot find -lXt
-/usr/bin/ld: cannot find -lpng
-/usr/bin/ld: cannot find -lgobject-2.0
-/usr/bin/ld: cannot find -lSM
-/usr/bin/ld: cannot find -lICE
-/usr/bin/ld: cannot find -lXrender
-/usr/bin/ld: cannot find -lfreetype
-/usr/bin/ld: cannot find -lfontconfig
-```
-To fix that, run:
-
-```bash
-$ sudo apt-get install libaudio-dev libgtk-3-dev libxt-dev
-```
 
 ### Conclusion
 
 With all done, it is time to run a match and test if everything has done with no errrors. 
-See the next tutorial [here](https://github.com/herodrigues/robocup2d/wiki/Running-a-match-with-agent2d).
+See the next tutorial [here](https://github.com/robocup2d/robocup2d/wiki/Running-a-match-with-agent2d).
