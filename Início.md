@@ -15,15 +15,7 @@ _Se você é iniciante, é recomendado que faça os tutoriais em ordem para melh
 > 4. [Configurando o trainer](https://github.com/robocup2d/robocup2d/wiki/Configurando-o-trainer)  
 > 5. [Criando formações com o fedit](https://github.com/robocup2d/robocup2d/wiki/Criando-formações-com-o-fedit)  
 > 6. [Autotools](https://github.com/robocup2d/robocup2d/wiki/Autotools)  
-
-- **Desenvolvimento da equipe**
-
-[1. Posicionamento dinâmico](https://github.com/robocup2d/robocup2d/wiki/Posicionamento dinâmico)
-
-**Misc**
-[2 - git SCM: configuração, branches, commits e github](https://github.com/robocup2d/robocup2d/wiki/git-SCM:-configura%C3%A7%C3%A3o,-branches-e-github) 
-
-- **Classes**:  
+> 7. [Posicionamento dinâmico](https://github.com/robocup2d/robocup2d/wiki/Posicionamento dinâmico)
 
 **_agent2D_**   
 > 1. Chain actions  
