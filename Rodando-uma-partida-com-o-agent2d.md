@@ -1,6 +1,6 @@
 **Tutorial anterior: [Instalando o simulador](https://github.com/robocup2d/iBots/wiki/Instalando-o-simulador).**
 
-_Se deseja uma forma prática de executar uma partida, pule para o próximo tutorial [SoccerWindow2 como debugger](https://github.com/robocup2d/wiki/wiki/SoccerWindow2-como-debugger)._
+_Se deseja uma forma mais prática de executar uma partida, pule para o próximo tutorial [SoccerWindow2 como debugger](https://github.com/robocup2d/wiki/wiki/SoccerWindow2-como-debugger)._
 
 ### Rodando o servidor e o monitor
 
