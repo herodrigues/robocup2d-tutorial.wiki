@@ -1,4 +1,4 @@
-### Configurando o ambiente e instalando o server e monitor
+### Configurando o ambiente e instalando o server
 
 Os passos a seguir foram testados e executados utilizando Ubuntu 12.04 LST e Debian Wheezy 7
 
