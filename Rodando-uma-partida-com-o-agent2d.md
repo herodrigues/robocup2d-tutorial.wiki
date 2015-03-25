@@ -1,6 +1,6 @@
-Tutorial anterior: [Instalando o simulador](https://github.com/robocup2d/iBots/wiki/Instalando-o-simulador).
+**Tutorial anterior: [Instalando o simulador](https://github.com/robocup2d/iBots/wiki/Instalando-o-simulador).**
 
-Se deseja uma forma prática de executar uma partida, pule para o próximo tutorial [SoccerWindow2 como debugger](https://github.com/robocup2d/wiki/wiki/SoccerWindow2-como-debugger).
+_Se deseja uma forma prática de executar uma partida, pule para o próximo tutorial [SoccerWindow2 como debugger](https://github.com/robocup2d/wiki/wiki/SoccerWindow2-como-debugger)._
 
 ### Rodando o servidor e o monitor
 
@@ -41,3 +41,5 @@ Abra outro terminal e entre com o mesmo comando citado acima, alterando o nome d
 ### Finalizando
 
 Com tudo feito, você terá os dois times em campo prontos para o jogo. Agora, basta dar um Ctrl+K para começar a partida.
+
+**Próximo tutorial [SoccerWindow2 como debugger](https://github.com/robocup2d/wiki/wiki/SoccerWindow2-como-debugger).**
