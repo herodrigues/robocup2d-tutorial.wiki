@@ -1,4 +1,6 @@
-  Para realizar as instruções descritas neste tutorial, siga o tutorial anterior sobre a [Instalação do simulador](https://github.com/robocup2d/iBots/wiki/Instalando-o-simulador).
+Tutorial anterior: [Instalando o simulador](https://github.com/robocup2d/iBots/wiki/Instalando-o-simulador).
+
+Se deseja uma forma prática de executar uma partida, pule para o próximo tutorial [SoccerWindow2 como debugger](https://github.com/robocup2d/wiki/wiki/SoccerWindow2-como-debugger).
 
 ### Rodando o servidor e o monitor
 
@@ -34,7 +36,6 @@ _Nota: substitua **nomeDaEquipe** pelo nome que deseja que a equipe possua.
 Se tiver problemas de permissão no segundo comando, execute_ `sudo chmod +x start.sh`.
 _Se os problemas persistirem, dê premissão para a pasta toda executando_ `sudo chmod 777 *`.
 
-Uma equipe já está em campo. É necessário por outra equipe em campo (jura?!).
 Abra outro terminal e entre com o mesmo comando citado acima, alterando o nome da equipe.
 
 ### Finalizando
