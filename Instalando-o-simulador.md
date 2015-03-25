@@ -1,45 +1,46 @@
-  Os passos a seguir foram feitos e testados utilizando Ubuntu Linux
+### Configurando o ambiente e instalando o server e monitor
 
-### Configurando o ambiente e instalando o servidor e monitor
+Os passos a seguir foram testados e executados utilizando Ubuntu 12.04 LST e Debian Wheezy 7
 
-**APENAS PARA O UBUNTU**
+Abra um terminal e execute:
 
-Abra o terminal (CTRL+ALT+T) e execute os seguintes comandos:
+```bash
+$ sudo apt-get install g++ build-essential libboost-all-dev qt4-dev-tools libaudio-dev libgtk-3-dev libxt-dev
+```
+
+**UBUNTU**
+
+Abra um terminal e execute os comandos:
 
 ```bash
 $ sudo apt-add-repository ppa:gnurubuntu/rubuntu
-```
-
-Isso irá adicionar uma entrada no sua source list baseada na sua versão do Ubuntu.
-
-**OUTRAS DISTRIBUIÇÕES DO LINUX**
-
-Se você está usando outra distribuição Linux, é recomendado adicionar o repositório da última versão do Ubuntu, que atualmente é saucy:
-
-Crie o arquivo:
-```bash
-sudo gedit /etc/apt/sources.list.d/robocup.list
-```
-
-Adicione:
-```
-deb http://ppa.launchpad.net/gnurubuntu/rubuntu/ubuntu saucy main 
-deb-src http://ppa.launchpad.net/gnurubuntu/rubuntu/ubuntu saucy main 
-```
-
-Salve e feche o arquivo.
-
-Agora você pode continuar a instalação do simulador:
-
-```bash
 $ sudo apt-get update
-$ sudo apt-get install g++
-$ sudo apt-get install build-essential
-$ sudo apt-get install libboost-all-dev
-$ sudo apt-get install qt4-dev-tools
-$ sudo apt-get install rcssserver
-$ sudo apt-get install rcssmonitor
 ```
+Isto adicionará automaticamente uma entrada no source list baseada na versão do Ubuntu que você está utilizando.
+
+Instale o server:
+```bash
+$ sudo apt-get install rcssserver
+```
+
+**OUTRAS DISTRIBUIÇÕES LINUX**
+
+Instale as libs bison e flex:
+```bash
+$ sudo apt-get install bison flex
+```
+
+Faça o download do arquivo rcssserver [aqui](http://sourceforge.net/projects/sserver/files/)
+_Observe que x.x.x é a versão do arquivo._
+
+Execute:
+```bash
+$ tar -zxpf rcssserver-x.x.x.tar.gz
+$ cd rcssserver-x.x.x
+$ ./configure && make
+$ sudo make install
+```
+____________________________________________________________________________________
 
 Agora, vá até o repositório oficial da Robocup no SourceForge clicando [aqui](http://en.sourceforge.jp/projects/rctools/releases/).
 
@@ -97,48 +98,42 @@ $ make
 $ sudo make install
 ```
 
-### (Opcional) Instalando o monitor soccerwindow2
+### Instalando o monitor
 
-Existe outro monitor da Robocup com mais detalhes da partida e informações do jogador.  Este monitor é usado na competição mundial da Robocup. Se deseja instalá-lo, basta seguir estas instruções:
+Existem dois monitores: rcssmonitor e soccerwindow2
 
-No repositório da Robocup citado no início deste tutorial, baixe o arquivo soccerwindow2. Ou clique [aqui](http://en.sourceforge.jp/projects/rctools/downloads/51942/soccerwindow2-5.1.0.tar.gz/) para baixar a última versão utilizada por nossa equipe.
+Eu recomendo usar o soccerwindow2 por ser um monitor bem mais completo e que também pode ser usado como debugger. Mais informações em [SoccerWindow2 como debugger](https://github.com/robocup2d/wiki/wiki/Soccerwindow2-como-debugger).
 
-Abra um terminal e descompacte o arquivo:
+**Instalando o rcssmonitor**
 
-```bash 
-$ tar -zxpf soccerwindow2-x.x.x.tar.gz
-```
-
-Entre no diretório do arquivo descompactado:
-
+Se você está usando Ubuntu e deseja instalar o rcssmonitor, baste executar:
 ```bash
-$ cd soccerwindow2-x.x.x.tar.gz
+sudo apt-get install rcssmonitor
 ```
 
-Entre com os seguintes comandos:
+Se está usando outra distribuição Linux, faça o download do rcssmonitor [aqui](http://sourceforge.net/projects/sserver/files/rcssmonitor/15.1.1/rcssmonitor-15.1.1.tar.gz/download).
+
+Após ter feito o download, abra um terminal e execute os comandos:
 
 ```bash 
+$ tar -zxpf rcssmonitor-x.x.x.tar.gz
+$ cd rcssmonitor-x.x.x.tar.gz
 $ ./configure
 $ make
 $ sudo make install
 ```
 
-Provavelmente, os seguintes erros serão mostrados após:
+**Instalando o SoccerWindow2**
 
-```bash
-/usr/bin/ld: cannot find -laudio
-/usr/bin/ld: cannot find -lpng
-/usr/bin/ld: cannot find -lgobject-2.0
-/usr/bin/ld: cannot find -lXi
-/usr/bin/ld: cannot find -lXrender
-/usr/bin/ld: cannot find -lfreetype
-/usr/bin/ld: cannot find -lfontconfig
-```
-Para isso, basta rodar os seguintes comandos:
+Faça o download do soccerwindow2 [aqui](http://en.sourceforge.jp/projects/rctools/downloads/51942/soccerwindow2-5.1.0.tar.gz/).
 
-```bash
-$ sudo apt-get install libaudio-dev
-$ sudo apt-get install libgtk-3-dev
+Abra um terminal e execute:
+```bash 
+$ tar -zxpf soccerwindow2-x.x.x.tar.gz
+$ cd soccerwindow2-x.x.x.tar.gz
+$ ./configure
+$ make
+$ sudo make install
 ```
 
 ### Finalizando
