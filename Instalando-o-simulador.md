@@ -30,7 +30,8 @@ Instale as libs bison e flex:
 $ sudo apt-get install bison flex
 ```
 
-Faça o download do arquivo rcssserver [aqui](http://sourceforge.net/projects/sserver/files/)
+Faça o download do arquivo rcssserver [aqui](http://sourceforge.net/projects/sserver/files/).
+
 _Observe que x.x.x é a versão do arquivo._
 
 Execute:
@@ -41,6 +42,8 @@ $ ./configure && make
 $ sudo make install
 ```
 ____________________________________________________________________________________
+
+Os passos a seguir independem da sua distribuição linux.
 
 Agora, vá até o repositório oficial da Robocup no SourceForge clicando [aqui](http://en.sourceforge.jp/projects/rctools/releases/).
 
