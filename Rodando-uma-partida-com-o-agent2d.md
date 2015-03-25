@@ -4,13 +4,12 @@ _Se deseja uma forma mais prática de executar uma partida, pule para o próximo
 
 ### Rodando o servidor e o monitor
 
-Abra um terminal (CTRL+ALT+T) e digite o comando:
+Abra um terminal e digite o comando:
 
 ```bash
 $ rcssserver &
 ```
 
-Com isso, o servidor já está rodando. 
 Agora precisamos rodar um monitor para visualizar a partida que será iniciada posteriormente. 
 Se você instalou os dois monitores, rcssmonitor e soccerwindow2, escolha qual deseja rodar. Para isso, entre com o comando:
 
