@@ -3,11 +3,7 @@
 
 - Dê preferência para usar sua distribuição Linux em inglês. Alguns problemas podem ocorrer durante a execução do simulador se sua distribuição Linux estiver em português.  
 
-### Artigos:  
-
-- **Tutoriais:**  
-
-_Se você é iniciante, é recomendado que faça os tutoriais em ordem para melhor aprendizado:_
+### Tutoriais:  
 
 > 1. [Instalando o simulador](https://github.com/robocup2d/robocup2d/wiki/Instalando-o-simulador)  
 > 2. [Rodando uma partida com o agent2D](https://github.com/robocup2d/robocup2d/wiki/Rodando-uma-partida-com-o-agent2d)  
