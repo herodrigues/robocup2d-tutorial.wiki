@@ -17,12 +17,12 @@ As equipes entrarão em campo e o servidor será iniciado.
 As informação de debug ainda não aparece, pois é necessário escolher em qual membro ou membros das equipes você desejar manter o foco.
 
 No menu, vá em _Debug > View Preference_ ou simplesmente Ctrl+V. Na aba _Object_, vá na seção _Player Selection_ e escolha entre os seguintes items:
-- Auto left: visualiza informações de todos os jogadores do time que está do lado esquerdo do campo
-- Left number X: visualiza informações do jogador número X do time que está do lado esquerdo do campo 
-- Left coach: visualiza informações do técnico do time que está do lado esquerdo do campo 
-- Auto right: visualiza informações de todos os jogadores do time que está do lado direito do campo
-- Right number X: visualiza informações do jogador número X do time que está do lado direito do campo 
-- Right coach: visualiza informações do técnico do time que está do lado direito do campo 
+- **Auto left**: visualiza informações de todos os jogadores do time que está do lado esquerdo do campo
+- **Left number X**: visualiza informações do jogador número X do time que está do lado esquerdo do campo 
+- **Left coach**: visualiza informações do técnico do time que está do lado esquerdo do campo 
+- **Auto right**: visualiza informações de todos os jogadores do time que está do lado direito do campo
+- **Right number X**: visualiza informações do jogador número X do time que está do lado direito do campo 
+- **Right coach**: visualiza informações do técnico do time que está do lado direito do campo 
 
 Pressione Ctrl+K para iniciar a partida.
 Obs: como o rcssserver não foi iniciado em auto_mode=on, será preciso dar Kick off na partida novamente após 3000 ciclos (meio-tempo da partida).
