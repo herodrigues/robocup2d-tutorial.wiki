@@ -9,12 +9,12 @@
 
 _Se você é iniciante, é recomendado que faça os tutoriais em ordem para melhor aprendizado:_
 
-- [Instalando o simulador](https://github.com/robocup2d/robocup2d/wiki/Instalando-o-simulador)  
-- [Rodando uma partida com o agent2D](https://github.com/robocup2d/robocup2d/wiki/Rodando-uma-partida-com-o-agent2d)  
-- [SoccerWindow2 como debugger](https://github.com/robocup2d/robocup2d/wiki/SoccerWindow2 como debugger)  
-- [Configurando o trainer](https://github.com/robocup2d/robocup2d/wiki/Configurando-o-trainer)  
-- [Criando formações com o fedit](https://github.com/robocup2d/robocup2d/wiki/Criando-formações-com-o-fedit)  
-- [Autotools](https://github.com/robocup2d/robocup2d/wiki/Autotools)  
+> 1. [Instalando o simulador](https://github.com/robocup2d/robocup2d/wiki/Instalando-o-simulador)  
+> 2. [Rodando uma partida com o agent2D](https://github.com/robocup2d/robocup2d/wiki/Rodando-uma-partida-com-o-agent2d)  
+> 3. [SoccerWindow2 como debugger](https://github.com/robocup2d/robocup2d/wiki/SoccerWindow2 como debugger)  
+> 4. [Configurando o trainer](https://github.com/robocup2d/robocup2d/wiki/Configurando-o-trainer)  
+> 5. [Criando formações com o fedit](https://github.com/robocup2d/robocup2d/wiki/Criando-formações-com-o-fedit)  
+> 6. [Autotools](https://github.com/robocup2d/robocup2d/wiki/Autotools)  
 
 - **Desenvolvimento da equipe**
 
