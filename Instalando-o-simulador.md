@@ -85,22 +85,6 @@ $ make
 $ sudo make install
 ```
 
-### Instalando o agent2d
-
-Entre no diretório do arquivo descompactado:
-
-```bash 
-$ cd agent2d-x.x.x/
-```
-
-Entre com os comandos abaixo:
-
-```bash 
-$ ./configure
-$ make
-$ sudo make install
-```
-
 ### Instalando o monitor
 
 Existem dois monitores: rcssmonitor e soccerwindow2
@@ -137,6 +121,21 @@ $ cd soccerwindow2-x.x.x.tar.gz
 $ ./configure
 $ make
 $ sudo make install
+```
+
+### Instalando o agent2d
+
+Entre no diretório do arquivo descompactado:
+
+```bash 
+$ cd agent2d-x.x.x/
+```
+
+Entre com os comandos abaixo:
+
+```bash 
+$ ./configure
+$ make
 ```
 
 ### Finalizando
