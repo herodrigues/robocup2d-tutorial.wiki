@@ -7,27 +7,21 @@
 
 - **Tutoriais:**  
 
-[1 - Instalando o simulador](https://github.com/robocup2d/robocup2d/wiki/Instalando-o-simulador)  
+_Se você é iniciante, é recomendado que faça os tutoriais em ordem para melhor aprendizado:_
 
-[2 - Rodando uma partida com o agent2D](https://github.com/robocup2d/robocup2d/wiki/Rodando-uma-partida-com-o-agent2d)  
+- [Instalando o simulador](https://github.com/robocup2d/robocup2d/wiki/Instalando-o-simulador)  
+- [Rodando uma partida com o agent2D](https://github.com/robocup2d/robocup2d/wiki/Rodando-uma-partida-com-o-agent2d)  
+- [SoccerWindow2 como debugger](https://github.com/robocup2d/robocup2d/wiki/SoccerWindow2 como debugger)  
+- [Configurando o trainer](https://github.com/robocup2d/robocup2d/wiki/Configurando-o-trainer)  
+- [Criando formações com o fedit](https://github.com/robocup2d/robocup2d/wiki/Criando-formações-com-o-fedit)  
+- [Autotools](https://github.com/robocup2d/robocup2d/wiki/Autotools)  
 
-[3 - Configurando o trainer](https://github.com/robocup2d/robocup2d/wiki/Configurando-o-trainer)  
-
-[4 - Criando formações com o fedit](https://github.com/robocup2d/robocup2d/wiki/Criando-formações-com-o-fedit)  
-
-- **Análises, estatísticas e debugging**:  
-
-- **Ferramentas**:   
-
-[1 - Autotools](https://github.com/robocup2d/robocup2d/wiki/Autotools)  
-
-[2 - git SCM: configuração, branches, commits e github](https://github.com/robocup2d/robocup2d/wiki/git-SCM:-configura%C3%A7%C3%A3o,-branches-e-github) 
-
-[3 - SoccerWindow2 como debugger](https://github.com/robocup2d/robocup2d/wiki/SoccerWindow2 como debugger)  
-
-- ** Desenvolvimento da equipe **
+- **Desenvolvimento da equipe**
 
 [1. Posicionamento dinâmico](https://github.com/robocup2d/robocup2d/wiki/Posicionamento dinâmico)
+
+**Misc**
+[2 - git SCM: configuração, branches, commits e github](https://github.com/robocup2d/robocup2d/wiki/git-SCM:-configura%C3%A7%C3%A3o,-branches-e-github) 
 
 - **Classes**:  
 
