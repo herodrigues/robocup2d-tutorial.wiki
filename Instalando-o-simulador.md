@@ -109,7 +109,7 @@ Eu recomendo usar o soccerwindow2 por ser um monitor bem mais completo e que tam
 
 **Instalando o rcssmonitor**
 
-Se você está usando Ubuntu e deseja instalar o rcssmonitor, baste executar:
+Se você está usando Ubuntu, basta executar:
 ```bash
 sudo apt-get install rcssmonitor
 ```
