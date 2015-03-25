@@ -22,12 +22,8 @@
 [1 - Autotools](https://github.com/robocup2d/robocup2d/wiki/Autotools)  
 
 [2 - git SCM: configuração, branches, commits e github](https://github.com/robocup2d/robocup2d/wiki/git-SCM:-configura%C3%A7%C3%A3o,-branches-e-github) 
- 
-[3 - Script para rodar server, monitor e teams](https://github.com/robocup2d/robocup2d/wiki/Script-para-rodar-server,-times-e-monitor)  
 
-[4 - Script com várias equipes](https://github.com/robocup2d/robocup2d/wiki/Script-com-varias-equipes)  
-
-[5 - SoccerWindow2 como debugger](https://github.com/robocup2d/robocup2d/wiki/SoccerWindow2 como debugger)  
+[3 - SoccerWindow2 como debugger](https://github.com/robocup2d/robocup2d/wiki/SoccerWindow2 como debugger)  
 
 - ** Desenvolvimento da equipe **
 
