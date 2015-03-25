@@ -4,7 +4,7 @@ Esse ferramenta vai ser de extrema importância pois é muito trabalhoso ficar e
 
 Antes de tudo, instale o Autotools:
 ```bash
-$ sudo apt-get install autotools-dev
+$ sudo apt-get install autotools-dev autoconf
 ```
 Agora, entre na pasta do código-fonte do ibots2D e execute o comando:
 ```bash
