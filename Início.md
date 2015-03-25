@@ -13,7 +13,7 @@
 > 6. [Autotools](https://github.com/robocup2d/robocup2d/wiki/Autotools)  
 > 7. [Posicionamento dinâmico](https://github.com/robocup2d/robocup2d/wiki/Posicionamento dinâmico)
 
-**_agent2D_**   
+**agent2D**   
 > 1. Chain actions  
 [ActionGenerator](https://github.com/robocup2d/robocup2d/wiki/ActionGenerator)  
 [ActionStatePair](https://github.com/robocup2d/robocup2d/wiki/ActionStatePair)  
@@ -35,7 +35,7 @@
 >4. Outros   
 [Strategy](https://github.com/robocup2d/robocup2d/wiki/Strategy)   
 
-**_librcsc_**   
+**librcsc**   
 >1. Geometria   
 [AngleDeg](https://github.com/robocup2d/robocup2d/wiki/AngleDeg)  
 [Line2D](https://github.com/robocup2d/robocup2d/wiki/Line2D)  
