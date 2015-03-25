@@ -29,8 +29,10 @@ Pressione Ctrl+K para iniciar a partida.
 _Obs: como o rcssserver não foi iniciado em auto_mode=on, será preciso dar Kick off na partida novamente após 3000 ciclos (meio-tempo da partida)._
 
 A imagem abaixo mostra uma partida em pausa no ciclo 2810 com o debug ativo para toda a equipe iBots2D:
+
 ![](https://raw.githubusercontent.com/robocup2d/wiki/master/debug-view.png)
-Imagem maior [aqui](https://raw.githubusercontent.com/robocup2d/wiki/master/debug-view.png)
+> Imagem maior [aqui](https://raw.githubusercontent.com/robocup2d/wiki/master/debug-view.png)
+
 
 - Os círculos azuis representam as últimas posições conhecidas dos adversários pelo jogador número 7 (jogador que está com a bola).
 - Os círculos verdes representam as últimas posições conhecidas dos companheiros de equipe pelo jogador número 7 (jogador que está com a bola).
