@@ -12,12 +12,9 @@ $ autoreconf
 ```
 O comando acima só é necessário pois o Makefile original do agent2D foi feito com uma versão mais antiga do Autotools.
 
-Na pasta src do código-fonte do ibots2D existe um aquivo chamado Makefile.am. É esse arquivo que você adicionará as suas classes. Após isso, vá um nível acima da pasta src e execute.
-```bash
-$ automake
-$ ./configure
-```
-O primeiro comando gera o arquivo Makefile.in a partir do Makefile.am. O segundo comando transforma o Makefile.in em Makefile. Você adicionará suas classes no arquivo Makefile.am como nesse exemplo:
+Na pasta src do código-fonte do ibots2D existe um aquivo chamado Makefile.am.
+Você adicionará suas classes nesse arquivo Makefile.am como nesse exemplo:
+
 ```bash
 ## Process this file with automake to produce Makefile.in
 
@@ -32,6 +29,15 @@ PLAYERHEADERS = \
     body_clear_ball2008.h \
         # ...
 ```
+
+Após isso, vá um nível acima da pasta src e execute.
+```bash
+$ automake
+$ ./configure
+```
+
+O primeiro comando gera o arquivo Makefile.in a partir do Makefile.am. O segundo comando transforma o Makefile.in em Makefile.
+
 Feito isso, agora é só ir até a pasta src novamente e compilar o projeto com o comando:
 ```bash
 $ make
