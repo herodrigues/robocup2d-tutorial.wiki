@@ -51,9 +51,3 @@ Salvar os logs: File > Save Debug View
 Para realizar o debug após o término da partida, abra o arquivo rcg e os logs:
 File > Open rcg file
 File > Open debug view
-
-Debug message: é necessário abrir os logs (.dcl)
-- Visualizar mensagens específicas
-- Mostrar/oculta opções no debug (last seen position, view self, ball, etc)
-
-Em view > view preference, na aba Object, na seção Player Selection você pode visualizar as informações do debug para um determinado jogador/técnico ou para o time todo.
