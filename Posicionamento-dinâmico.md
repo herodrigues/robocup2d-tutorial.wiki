@@ -7,8 +7,7 @@ A marcação próxima a um adversário específico é necessária quando o time 
 Com a posse de bola, uma marcação no campo de defesa pode trazer problemas ao tentar receber a bola em um passe; porém, no seu campo de ataque e estando sem a bola, isto será o objetivo principal desse comportamento. Para conseguir isto, mais do que marcar o adversário desejado é necessário mover-se próximo à posição da bola.
 Antes de decidir a posição-alvo do movimento de marcação, primeiro é necessário determinar qual jogador adversário será marcado. No código a seguir, decide-se qual jogador adversário será o candidato:
 
-```
-#!cpp
+```cpp
 const PlayerObject * getMarkTarget( const WorldModel & wm, const Vector2D & home_pos ) 
 {
 	double dist_opp_to_home = 1000.0;
@@ -36,8 +35,7 @@ O código acima determina a posição para onde o player agent deve realizar o m
 
 Obtendo-se um ponteiro para o PlayerObject do adversário no método getMarkTarget, uma última modificação na coordenada Y é necessária para retroceder sem precisar de nenhuma rotação extra. Aqui, utiliza-se o valor da posição Y do próprio agent player, mas você pode utilizar um valor fixo.
 
-```
-#!cpp
+```cpp
 AngleDeg block_angle = ( wm.ball().pos() - opp->pos() ).th();
 Vector2D block_point = opp->pos() + Vector2D::polar2vector( 0.2, block_angle );
 block_point.x -= 0.1;
@@ -57,8 +55,7 @@ Bloquear a linha de passe é uma importante tática defensiva pois reduz-se as o
 
 O código a seguir mostra como bloquear a linha de passe da frente do gol até a direção do escanteio.
 
-```
-#!cpp
+```cpp
 const BallObject & ball = agent->world().ball();
 Vector2D center( -41.5, 0.0 );
 
@@ -87,8 +84,7 @@ Nesse caso, é necessário que haja uma marcação na frente do adversário.
 
 Segue o código: 
 
-```
-#!cpp
+```cpp
 const WorldModel & wm = agent->world();
 const PlayerObject * opp = wm.interceptTable()->fastestOpponent();
 
@@ -125,8 +121,7 @@ Prever o comportamento do adversário pode ser mais eficaz quando executado pelo
 Existem vários métodos para calcular o campo potencial como uma forma de mudar a posição do movimento. O código a seguir obtém a densidade do jogador em uma certa posição.
 
 
-```
-#!cpp
+```cpp
 Vector2D target_point( 45.0, 0.0 );
 double congestion = 0.0;
 const PlayerPtrCont::const_iterator end = agent->world().getOpponentsFromSelf().end();
@@ -145,8 +140,7 @@ Uma solução para isto é registrar a intenção de movimento do tempo limite e
 No entanto, mesmo reduzindo movimentos utilizando intention, mudanças dinâmicas da posição-alvo que está em movimento parece não surtir muito efeito. Se você deseja um efeito mais confiável, é melhor usar um método que incorpore regras estáticas que serão descritos abaixo.
 
 
-```
-#!cpp
+```cpp
 const WorldModel & wm = agent->world();
 Vector2D target_point = home_pos;
 
@@ -173,8 +167,7 @@ if ( wm.ball().pos().y * wm.self().pos().y < 0.0 && wm.ball().pos().x > 40.0
 Você também pode realizar a operação para cancelar a marcação através de regras de posicionamento fixo. Desta forma, é possível determinar a posição fixa do target point. Para ser mais preciso, isto não é um posicionamento dinâmico, isto é um posicionamento tático para uma situação local, como será explicado na mais detalhadamente na próxima seção.
 Por exemplo, no caso da role ForwardSide, o que você deve fazer é passar para a frente do gol para marcar o adversário de frente como mostrado no código a seguir.
 
-```
-#!cpp
+```cpp
 const WorldModel & wm = agent->world();
 Vector2D target_point = home_pos;
 
@@ -201,8 +194,7 @@ if ( wm.ball().pos().y * wm.self().pos().y < 0.0 && wm.ball().pos().x > 40.0
 A melhor ideia durante o jogo é ajustar a orientação do corpo mesmo quando não há ação a ser feita, em particular, quando o jogador já atingiu a posição final do seu movimento.
 Para um jogador ofensivo, é suficiente apenas rodar o corpo para a direção da linha de gol adversário. Isso pode ser facilmente obtido com o código a seguir:
 
-```
-#!cpp
+```cpp
 if ( ! Body_GoToPoint( target_point, dist_thr, dash_power).execute( agent ) ) {
     Vector2D face_point( 100.0, wm.self().pos().y );
     Body_TurnToPoint( face_point ).execute( agent );
@@ -210,8 +202,7 @@ if ( ! Body_GoToPoint( target_point, dist_thr, dash_power).execute( agent ) ) {
 ```
 Além disso, é útil ajustar a posição através do rear dash sem precisar mudar a orientação do corpo quando um jogador com role de marcação mais agressiva tiver que se mover continuamente para a target position.
 
-```
-#!cpp
+```cpp
 if ( wm.self().pos().x > target_point.x + dist_thr*0.5 
     && std::fabs( wm.self().pos().x - target_point.x ) < 3.0 && wm.self().body().abs() < 10.0 ) {
 
@@ -222,8 +213,7 @@ if ( wm.self().pos().x > target_point.x + dist_thr*0.5
 
 Para um jogador com role defensiva, é necessário elaborar quase que um "comportamento racional" de interceptação. Por exemplo, no caso de uma role que faz uma linha defensiva a interceptação, considerando que é necessário o movimento que interfira o curso de movimento do jogador adversário de lado a lado, é mostrado no código a seguir: 
 
-```
-#!cpp
+```cpp
 if ( ! Body_GoToPoint( target_point, dist_thr, dash_power ).execute( agent ) ) {
     Vector2D face_point( wm.self().pos().x, 0.0 );
     face_point.y = ( wm.ball().pos().y < wm.self().pos().y ? -40.0 : 40.0 );
@@ -233,8 +223,7 @@ if ( ! Body_GoToPoint( target_point, dist_thr, dash_power ).execute( agent ) ) {
 
 Além disso, você precisará armazenar a direção perpendicular do corpo do player agent em relação à bola de modo que ficar fácil de lidar caso ela seja chutada de repente:
 
-```
-#!cpp
+```cpp
 
 if ( ! Body_GoToPoint( target_point, dist_thr, dash_power ).execute( agent ) ) {
     AngleDeg body_angle = wm.ball().angleFromSelf();
