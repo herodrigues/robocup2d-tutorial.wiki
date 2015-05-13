@@ -31,7 +31,7 @@ $ sudo apt-get install bison flex
 Faça o download do arquivo rcssserver [aqui](http://sourceforge.net/projects/sserver/files/).
 
 _Observe que x.x.x é a versão do arquivo.
-No Debian 8, especifique o caminho da boost ```bash $ sudo ./configure --with-boost-libdir=/usr/lib/x86_64-linux-gnu```_
+No Debian 8, especifique o caminho da boost ```bash $ ./configure --with-boost-libdir=/usr/lib/x86_64-linux-gnu```_
 
 ```bash
 $ tar -zxpf rcssserver-x.x.x.tar.gz
