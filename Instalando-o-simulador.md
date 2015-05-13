@@ -23,10 +23,7 @@ $ sudo apt-get install rcssserver
 
 **OUTRAS DISTRIBUIÇÕES LINUX**
 
-_Problemas podem ocorrer em versões mais novas de distribuições Linux que utilizam versões da library bison superior à 2.7, portanto, é recomendável instalar a versão 2.7.1.
-Use ```bash 
-$ sudo apt-get install bison=2.7.1
-```_
+_Problemas podem ocorrer em versões mais novas de distribuições Linux que utilizam versões da library bison superior à 2.7, portanto, é recomendável instalar a versão 2.7.1. Use ```bash $ sudo apt-get install bison=2.7.1```_
 
 Instale as libs bison e flex:
 ```bash
@@ -36,9 +33,7 @@ $ sudo apt-get install bison flex
 Faça o download do arquivo rcssserver [aqui](http://sourceforge.net/projects/sserver/files/).
 
 _Observe que x.x.x é a versão do arquivo.
-No Debian 8, especifique o caminho da boost ```
-bash $ ./configure --with-boost-libdir=/usr/lib/x86_64-linux-gnu
-```_
+No Debian 8, especifique o caminho da boost ```bash $ ./configure --with-boost-libdir=/usr/lib/x86_64-linux-gnu```_
 
 ```bash
 $ tar -zxpf rcssserver-x.x.x.tar.gz
