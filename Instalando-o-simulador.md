@@ -23,7 +23,8 @@ $ sudo apt-get install rcssserver
 
 **OUTRAS DISTRIBUIÇÕES LINUX**
 
-_Problemas podem ocorrer em versões mais novas de distribuições Linux que utilizam versões da library bison superior à 2.7, portanto, é recomendável instalar a versão 2.7.1_
+_Problemas podem ocorrer em versões mais novas de distribuições Linux que utilizam versões da library bison superior à 2.7, portanto, é recomendável instalar a versão 2.7.1.
+Use ```bash $ sudo apt-get install bison=2.7.1```_
 
 Instale as libs bison e flex:
 ```bash
