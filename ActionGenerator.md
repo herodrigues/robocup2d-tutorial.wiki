@@ -43,6 +43,6 @@ Essa classe serve de herança para diversas classes que gerarão cadeias de aç�
 
 Todas as classes do tipo "action_gen_" possuem um método generate (que é um método na classe pai, ActionGenerator). O método generate tem por objetivo gerar uma cadeia de ações a serem tomadas de acordo com cada estado previsto. O modelo de mundo do jogador é passado como parâmetro, assim como um ponteiro para vector que armazenará o resultado de ActionStatePair.
 
-Cada método generate de cada classe act_gen_, consequentemente, tem sua particularidade e estão explicados no seu específico wiki.
+Cada método generate de cada classe act_gen_, consequentemente, tem sua particularidade e está explicado no seu específico wiki.
 
 
